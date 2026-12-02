@@ -17,8 +17,8 @@
       "packType": "audio",
       "title": "Audio Content Pack V1",
       "description": "US/UK/VI pronunciation audio for EnglishPicture.",
-      "version": "1.0.0",
-      "sizeBytes": 71941747,
+      "version": "1.0.1",
+      "sizeBytes": 72027122,
       "manifestUrl": "packs/AUDIO-CONTENT-01.json"
     }
   ]
